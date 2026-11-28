@@ -160,10 +160,10 @@ function TokenPalette() {
           Border Radius Tokens
         </h2>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6">
-          <RadiusSwatch token="--token-radius-sm" label="Radius SM" value="0.25rem" />
-          <RadiusSwatch token="--token-radius-md" label="Radius MD" value="0.375rem" />
-          <RadiusSwatch token="--token-radius-lg" label="Radius LG" value="0.5rem" />
-          <RadiusSwatch token="--token-radius-xl" label="Radius XL" value="0.75rem" />
+          <RadiusSwatch token="--token-radius-sm" label="Radius SM" value="0.75rem" />
+          <RadiusSwatch token="--token-radius-md" label="Radius MD" value="0.875rem" />
+          <RadiusSwatch token="--token-radius-lg" label="Radius LG" value="1rem" />
+          <RadiusSwatch token="--token-radius-xl" label="Radius XL" value="1.25rem" />
           <RadiusSwatch token="--token-radius-full" label="Radius Full" value="9999px" />
         </div>
       </section>

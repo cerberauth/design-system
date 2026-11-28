@@ -38,17 +38,17 @@
 
   /* ─── Color: Surface hierarchy (dark) ───────────────────────────────────── */
   /* Dark surfaces are tinted neutrals that invert the light layering model    */
-  --token-surface: oklch(0.145 0.002 264);                /* dark canvas */
-  --token-surface-container-lowest: oklch(0.120 0.002 264); /* deepest (under-surface) */
-  --token-surface-container-low: oklch(0.165 0.002 264);  /* structural groupings */
-  --token-surface-container: oklch(0.188 0.003 264);       /* mid-level containers */
-  --token-surface-container-high: oklch(0.215 0.003 264);  /* secondary button bg */
-  --token-surface-container-highest: oklch(0.255 0.004 264); /* critical interactive */
-  --token-surface-dim: oklch(0.118 0.002 264);             /* recessed (darkest) */
+  --token-surface: oklch(0.1091 0.0091 301.70);
+  --token-surface-container-lowest: oklch(0.0900 0.0080 301.70);
+  --token-surface-container-low: oklch(0.1376 0.0118 301.06);
+  --token-surface-container: oklch(0.1486 0.0140 300.00);
+  --token-surface-container-high: oklch(0.2217 0.0242 299.71);
+  --token-surface-container-highest: oklch(0.2505 0.0293 299.57);
+  --token-surface-dim: oklch(0.0900 0.0080 301.70);
 
   /* ─── Color: On-surface (dark) ─────────────────────────────────────────── */
-  --token-on-surface: var(--primitive-neutral-50);          /* near-white for dark bg */
-  --token-on-surface-variant: oklch(0.793 0.010 264);       /* medium light labels */
+  --token-on-surface: oklch(0.9838 0.0035 247.86);
+  --token-on-surface-variant: oklch(0.7497 0.0224 301.01);
 
   /* ─── Color: Surface aliases ────────────────────────────────────────────── */
   --token-bg: var(--token-surface);
@@ -59,12 +59,18 @@
   --token-popover-fg: var(--token-on-surface);
 
   /* ─── Color: Subtle ─────────────────────────────────────────────────────── */
-  --token-muted: var(--primitive-gray-800);
-  --token-muted-fg: var(--primitive-gray-400);
+  --token-muted: oklch(0.2217 0.0242 299.71);
+  --token-muted-fg: oklch(0.7497 0.0224 301.01);
 
   /* ─── Color: Utility ────────────────────────────────────────────────────── */
-  --token-outline-variant: oklch(0.380 0.016 264); /* muted blue-gray in dark */
-  --token-border: var(--primitive-gray-800);
-  --token-input: var(--primitive-gray-700);
+  --token-outline-variant: oklch(0.3200 0.0293 299.57);
+  --token-border: oklch(0.2505 0.0293 299.57);
+  --token-input: oklch(0.2505 0.0293 299.57);
   --token-ring: var(--primitive-blue-400);
+
+  /* ─── Shadow (dark) ─────────────────────────────────────────────────────── */
+  --token-shadow-xs: 0 20px 40px -10px oklch(0 0 0 / 0.30);
+  --token-shadow-sm: 0 20px 40px -10px oklch(0 0 0 / 0.60), 0 1px 2px -1px oklch(0 0 0 / 0.60);
+  --token-shadow-md: 0 20px 40px -10px oklch(0 0 0 / 0.60), 0 2px 4px -1px oklch(0 0 0 / 0.60);
+  --token-shadow-lg: 0 20px 40px -10px oklch(0 0 0 / 0.60), 0 4px 6px -1px oklch(0 0 0 / 0.60);
 }

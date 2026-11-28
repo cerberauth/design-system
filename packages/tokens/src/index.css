@@ -121,18 +121,19 @@
 
   /* ─── Typography: Semantic size roles ───────────────────────────────── */
   /* Generates: text-display-lg, text-display-md, text-headline-lg, etc.   */
-  --text-display-lg: var(--token-font-size-display-lg);   /* 3rem, -0.02em tracking */
-  --text-display-md: var(--token-font-size-display-md);   /* 2.25rem, -0.02em tracking */
+  --text-display-lg: var(--token-font-size-display-lg);   /* 3rem, -0.045em tracking */
+  --text-display-md: var(--token-font-size-display-md);   /* 2.25rem, -0.045em tracking */
   --text-headline-lg: var(--token-font-size-headline-lg); /* 2rem */
   --text-title-lg: var(--token-font-size-title-lg);       /* 1.25rem, SemiBold */
   --text-body-md: var(--token-font-size-body-md);         /* 1rem, Regular */
   --text-label-md: var(--token-font-size-label-md);       /* 0.875rem, on-surface-variant */
 
   /* ─── Typography: Letter spacing ─────────────────────────────────────── */
-  /* Generates: tracking-display (for hero statements), tracking-tight, tracking-wide */
-  --tracking-display: var(--token-tracking-display); /* -0.02em */
-  --tracking-tight: var(--token-tracking-tight);     /* -0.01em */
-  --tracking-wide: var(--token-tracking-wide);       /* 0.025em */
+  /* Generates: tracking-display (for hero statements), tracking-tight, tracking-normal, tracking-wide */
+  --tracking-display: var(--token-tracking-display); /* -0.045em */
+  --tracking-tight: var(--token-tracking-tight);     /* -0.045em */
+  --tracking-normal: var(--token-tracking-normal);   /* -0.02em */
+  --tracking-wide: var(--token-tracking-wide);       /* 0.005em */
 
   /* ─── Typography: Font weights ───────────────────────────────────────── */
   /* Generates: font-regular (400), font-medium (500), font-semibold (600), font-bold (700) */
@@ -158,6 +159,7 @@
     font-family: var(--token-font-sans);
     font-size: var(--token-font-size-body-md);
     line-height: var(--token-line-height-normal);
+    letter-spacing: var(--token-tracking-normal);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
