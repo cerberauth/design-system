@@ -1,5 +1,11 @@
 # @cerberauth/tokens
 
+## 0.4.0
+
+### Minor Changes
+
+- c9cbcf5: Adopt the new theme: rounder radii, brand-tinted soft shadows, cool neutral surfaces, Plus Jakarta Sans and JetBrains Mono fonts and tighter letter spacing, keeping the blue and amber brand colors
+
 ## 0.3.1
 
 ### Patch Changes
