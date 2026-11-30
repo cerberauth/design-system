@@ -73,7 +73,7 @@
   /* Ghost border fallback: outline-variant at 15% opacity — felt, not seen */
   --token-outline-variant: var(--primitive-blue-gray-300); /* #c3c6d6 */
   --token-border: var(--primitive-neutral-200);
-  --token-input: var(--primitive-neutral-100);
+  --token-input: var(--primitive-neutral-200);
   --token-ring: var(--primitive-blue-500);
 
   /* ─── Spacing ───────────────────────────────────────────────────────────── */
@@ -90,18 +90,18 @@
   --token-radius-full: var(--primitive-radius-full);
 
   /* ─── Shadow ─────────────────────────────────────────────────────────────── */
-  /* Soft, low-contrast — depth leans on surface tone (No-Line rule), not heavy shadow */
-  --token-shadow-xs: 0 1px 2px 0 oklch(0 0 0 / 0.04);
-  --token-shadow-sm: 0 1px 3px 0 oklch(0 0 0 / 0.06), 0 1px 2px -1px oklch(0 0 0 / 0.06);
-  --token-shadow-md: 0 4px 6px -1px oklch(0 0 0 / 0.08), 0 2px 4px -2px oklch(0 0 0 / 0.06);
-  --token-shadow-lg: 0 10px 15px -3px oklch(0 0 0 / 0.10), 0 4px 6px -4px oklch(0 0 0 / 0.08);
+  /* Wide, soft, brand-tinted glow */
+  --token-shadow-xs: 0 8px 30px 0 oklch(0.546 0.245 262.88 / 0.04);
+  --token-shadow-sm: 0 8px 30px 0 oklch(0.546 0.245 262.88 / 0.08), 0 1px 2px -1px oklch(0.546 0.245 262.88 / 0.08);
+  --token-shadow-md: 0 8px 30px 0 oklch(0.546 0.245 262.88 / 0.08), 0 2px 4px -1px oklch(0.546 0.245 262.88 / 0.08);
+  --token-shadow-lg: 0 8px 30px 0 oklch(0.546 0.245 262.88 / 0.08), 0 4px 6px -1px oklch(0.546 0.245 262.88 / 0.08);
 
   /* ─── Typography: Font families ─────────────────────────────────────────── */
   --token-font-sans: var(--primitive-font-sans);
   --token-font-mono: var(--primitive-font-mono);
 
   /* ─── Typography: Semantic roles ─────────────────────────────────────────── */
-  /* Display: hero statements — tight tracking (-0.02em) per spec */
+  /* Display: hero statements — tight tracking */
   --token-font-size-display-lg: var(--primitive-font-size-5xl);  /* 3rem */
   --token-font-size-display-md: var(--primitive-font-size-4xl);  /* 2.25rem */
 
@@ -122,10 +122,10 @@
   --token-font-size-2xl: var(--primitive-font-size-2xl);
 
   /* ─── Typography: Letter spacing ─────────────────────────────────────────── */
-  --token-tracking-display: var(--primitive-tracking-tighter); /* -0.02em for Display */
-  --token-tracking-tight: var(--primitive-tracking-tight);     /* -0.01em */
-  --token-tracking-normal: var(--primitive-tracking-normal);
-  --token-tracking-wide: var(--primitive-tracking-wide);       /* 0.025em */
+  --token-tracking-display: var(--primitive-tracking-tighter); /* -0.045em */
+  --token-tracking-tight: var(--primitive-tracking-tight);     /* -0.045em */
+  --token-tracking-normal: var(--primitive-tracking-normal); /* -0.02em */
+  --token-tracking-wide: var(--primitive-tracking-wide);       /* 0.005em */
 
   /* ─── Typography: Font weights ───────────────────────────────────────────── */
   --token-font-weight-regular: var(--primitive-font-weight-regular);     /* 400 */
