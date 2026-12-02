@@ -1,5 +1,11 @@
 # @cerberauth/tokens
 
+## 0.4.1
+
+### Patch Changes
+
+- 9160e07: Only underline plain text links on hover. The global `a:hover` rule underlined every anchor, including links styled as buttons, cards or navigation items. The underline now applies only to anchors without a `class` attribute.
+
 ## 0.4.0
 
 ### Minor Changes
