@@ -171,6 +171,13 @@
 
   a:hover {
     color: var(--token-primary-container);
+  }
+
+  /* Only plain text links (no class attribute, e.g. links inside rendered
+     markdown) get an underline on hover. Anchors styled through classes —
+     buttons, cards, nav items — are more than a link and must not underline.
+     :where() keeps the specificity of the rule unchanged. */
+  a:where(:not([class])):hover {
     text-decoration: underline;
   }
 }
