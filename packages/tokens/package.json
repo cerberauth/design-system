@@ -1,10 +1,12 @@
 {
   "name": "@cerberauth/tokens",
   "version": "0.4.1",
-  "description": "Framework-agnostic CSS design tokens for CerberAuth",
+  "description": "Framework-agnostic CSS design tokens and brand assets for CerberAuth",
   "license": "MIT",
   "exports": {
-    "./css": "./src/index.css"
+    "./css": "./src/index.css",
+    "./logo.svg": "./src/brand/logo.svg",
+    "./logo-mono.svg": "./src/brand/logo-mono.svg"
   },
   "files": [
     "src"
@@ -13,7 +15,9 @@
     "design-tokens",
     "css",
     "tailwind",
-    "cerberauth"
+    "cerberauth",
+    "logo",
+    "brand"
   ],
   "repository": {
     "type": "git",

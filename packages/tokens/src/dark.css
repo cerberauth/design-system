@@ -9,10 +9,12 @@
 
 [data-theme="dark"] {
   /* ─── Color: Primary brand ──────────────────────────────────────────────── */
-  /* blue-600 to keep 4.5:1 contrast with white text (same rule as light theme) */
-  --token-primary: var(--primitive-blue-600);
-  --token-primary-fg: var(--primitive-white);
-  --token-primary-container: var(--primitive-blue-700);
+  /* Lighter blue so links and primary text stay readable on near-black
+     (7.3:1 on card). Filled primary buttons switch to a light fill in dark
+     mode (see Button in @cerberauth/ui); bg-primary keeps dark text. */
+  --token-primary: var(--primitive-blue-dark-link);
+  --token-primary-fg: var(--primitive-neutral-dark-950);
+  --token-primary-container: var(--primitive-blue-dark-hover);
   --token-primary-fixed: var(--primitive-blue-950);
 
   /* ─── Color: Secondary brand ────────────────────────────────────────────── */
@@ -26,6 +28,11 @@
   --token-destructive: var(--primitive-red-600);
   --token-destructive-fg: var(--primitive-white);
 
+  /* ─── Color: Success ───────────────────────────────────────────────────── */
+  /* Lighter green for text and dots on near-black (7.2:1 on card) */
+  --token-success: var(--primitive-green-dark);
+  --token-success-fg: var(--primitive-neutral-dark-950);
+
   /* ─── Color: Warning ─────────────────────────────────────────────────────── */
   /* Fixed surface inverts to a dark warning tint — token-warning/-fg keep their
      light-theme value (same rule as primary/destructive: contrast holds either way) */
@@ -33,22 +40,22 @@
   --token-warning-fixed-fg: var(--primitive-yellow-100);
 
   /* ─── Color: Accent ─────────────────────────────────────────────────────── */
-  --token-accent: var(--primitive-blue-950);
-  --token-accent-fg: var(--primitive-blue-200);
+  --token-accent: var(--primitive-blue-dark-accent);
+  --token-accent-fg: var(--primitive-blue-dark-accent-fg);
 
   /* ─── Color: Surface hierarchy (dark) ───────────────────────────────────── */
-  /* Dark surfaces are tinted neutrals that invert the light layering model    */
-  --token-surface: oklch(0.1091 0.0091 301.70);
-  --token-surface-container-lowest: oklch(0.0900 0.0080 301.70);
-  --token-surface-container-low: oklch(0.1376 0.0118 301.06);
-  --token-surface-container: oklch(0.1486 0.0140 300.00);
-  --token-surface-container-high: oklch(0.2217 0.0242 299.71);
-  --token-surface-container-highest: oklch(0.2505 0.0293 299.57);
-  --token-surface-dim: oklch(0.0900 0.0080 301.70);
+  /* Neutral near-black surfaces, no hue tint; higher layers are lighter     */
+  --token-surface: var(--primitive-neutral-dark-900);
+  --token-surface-container-lowest: var(--primitive-neutral-dark-950);
+  --token-surface-container-low: var(--primitive-neutral-dark-850);
+  --token-surface-container: var(--primitive-neutral-dark-800);
+  --token-surface-container-high: var(--primitive-neutral-dark-750);
+  --token-surface-container-highest: var(--primitive-neutral-dark-650);
+  --token-surface-dim: var(--primitive-neutral-dark-950);
 
   /* ─── Color: On-surface (dark) ─────────────────────────────────────────── */
-  --token-on-surface: oklch(0.9838 0.0035 247.86);
-  --token-on-surface-variant: oklch(0.7497 0.0224 301.01);
+  --token-on-surface: var(--primitive-neutral-dark-50);
+  --token-on-surface-variant: var(--primitive-neutral-dark-250);
 
   /* ─── Color: Surface aliases ────────────────────────────────────────────── */
   --token-bg: var(--token-surface);
@@ -59,18 +66,18 @@
   --token-popover-fg: var(--token-on-surface);
 
   /* ─── Color: Subtle ─────────────────────────────────────────────────────── */
-  --token-muted: oklch(0.2217 0.0242 299.71);
-  --token-muted-fg: oklch(0.7497 0.0224 301.01);
+  --token-muted: var(--primitive-neutral-dark-800);
+  --token-muted-fg: var(--primitive-neutral-dark-300);
 
   /* ─── Color: Utility ────────────────────────────────────────────────────── */
-  --token-outline-variant: oklch(0.3200 0.0293 299.57);
-  --token-border: oklch(0.2505 0.0293 299.57);
-  --token-input: oklch(0.2505 0.0293 299.57);
-  --token-ring: var(--primitive-blue-400);
+  --token-outline-variant: var(--primitive-neutral-dark-600);
+  --token-border: var(--primitive-neutral-dark-700);
+  --token-input: var(--primitive-neutral-dark-650);
+  --token-ring: var(--primitive-blue-dark-link);
 
   /* ─── Shadow (dark) ─────────────────────────────────────────────────────── */
-  --token-shadow-xs: 0 20px 40px -10px oklch(0 0 0 / 0.30);
-  --token-shadow-sm: 0 20px 40px -10px oklch(0 0 0 / 0.60), 0 1px 2px -1px oklch(0 0 0 / 0.60);
-  --token-shadow-md: 0 20px 40px -10px oklch(0 0 0 / 0.60), 0 2px 4px -1px oklch(0 0 0 / 0.60);
-  --token-shadow-lg: 0 20px 40px -10px oklch(0 0 0 / 0.60), 0 4px 6px -1px oklch(0 0 0 / 0.60);
+  --token-shadow-xs: 0 1px 2px oklch(0 0 0 / 0.40);
+  --token-shadow-sm: 0 1px 3px oklch(0 0 0 / 0.45);
+  --token-shadow-md: 0 4px 12px -2px oklch(0 0 0 / 0.50);
+  --token-shadow-lg: 0 24px 48px -16px oklch(0 0 0 / 0.70);
 }
