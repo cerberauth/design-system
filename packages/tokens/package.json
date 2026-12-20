@@ -1,6 +1,6 @@
 {
   "name": "@cerberauth/tokens",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "description": "Framework-agnostic CSS design tokens and brand assets for CerberAuth",
   "license": "MIT",
   "exports": {
