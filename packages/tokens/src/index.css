@@ -121,8 +121,8 @@
 
   /* ─── Typography: Semantic size roles ───────────────────────────────── */
   /* Generates: text-display-lg, text-display-md, text-headline-lg, etc.   */
-  --text-display-lg: var(--token-font-size-display-lg);   /* 3rem, -0.045em tracking */
-  --text-display-md: var(--token-font-size-display-md);   /* 2.25rem, -0.045em tracking */
+  --text-display-lg: var(--token-font-size-display-lg);   /* 3rem, -0.035em tracking */
+  --text-display-md: var(--token-font-size-display-md);   /* 2.25rem, -0.035em tracking */
   --text-headline-lg: var(--token-font-size-headline-lg); /* 2rem */
   --text-title-lg: var(--token-font-size-title-lg);       /* 1.25rem, SemiBold */
   --text-body-md: var(--token-font-size-body-md);         /* 1rem, Regular */
@@ -130,9 +130,9 @@
 
   /* ─── Typography: Letter spacing ─────────────────────────────────────── */
   /* Generates: tracking-display (for hero statements), tracking-tight, tracking-normal, tracking-wide */
-  --tracking-display: var(--token-tracking-display); /* -0.045em */
-  --tracking-tight: var(--token-tracking-tight);     /* -0.045em */
-  --tracking-normal: var(--token-tracking-normal);   /* -0.02em */
+  --tracking-display: var(--token-tracking-display); /* -0.035em */
+  --tracking-tight: var(--token-tracking-tight);     /* -0.025em */
+  --tracking-normal: var(--token-tracking-normal);   /* 0em */
   --tracking-wide: var(--token-tracking-wide);       /* 0.005em */
 
   /* ─── Typography: Font weights ───────────────────────────────────────── */
@@ -179,5 +179,26 @@
      :where() keeps the specificity of the rule unchanged. */
   a:where(:not([class])):hover {
     text-decoration: underline;
+  }
+
+  /* Headings: tight tracking and balanced line breaks. Size and weight are
+     left to the element classes; h1 uses the display tracking. */
+  h1,
+  h2,
+  h3 {
+    letter-spacing: var(--token-tracking-tight);
+    text-wrap: balance;
+  }
+  h1 {
+    letter-spacing: var(--token-tracking-display);
+  }
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Visible keyboard focus for anything that does not style its own. */
+  :focus-visible {
+    outline: 2px solid var(--token-ring);
+    outline-offset: 2px;
   }
 }

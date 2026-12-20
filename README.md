@@ -284,3 +284,29 @@ dark.css                dark mode overrides ([data-theme="dark"] { --token-prima
 index.css               @theme inline { --color-primary: var(--token-primary) }
                         generates Tailwind utilities: bg-primary, text-fg, rounded-md, …
 ```
+
+---
+
+### Dark sections on a light page
+
+The dark tokens are scoped to `[data-theme="dark"]`, so the attribute can go on any element, not only `<html>`. Use it for full-width contrast bands; give the element its own background and text colour so the flipped tokens show:
+
+```html
+<section data-theme="dark" class="bg-surface-container-lowest text-foreground">…</section>
+```
+
+## Brand assets
+
+`@cerberauth/tokens` ships the CerberAuth logo, so every app uses the same file:
+
+| Export | Use |
+| --- | --- |
+| `@cerberauth/tokens/logo.svg` | Brand blue mark, for light and dark backgrounds |
+| `@cerberauth/tokens/logo-mono.svg` | Single colour (`currentColor`), for inline SVG, pinned tabs and print |
+
+```astro
+---
+import logo from "@cerberauth/tokens/logo.svg";
+---
+<img src={logo.src} alt="CerberAuth" width="32" height="32" />
+```
